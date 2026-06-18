@@ -1,0 +1,44 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:search": "node -e \"require('./src/lib/searchIndex.mjs').buildSearchIndex()\"",
+    "dev": "npm run build:search && next dev --webpack",
+    "build": "npm run build:search && next build --webpack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@emotion/cache": "^11.14.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.4",
+    "@mui/material": "^7.3.4",
+    "@mui/material-nextjs": "^7.3.3",
+    "@mui/x-tree-view": "^6.17.0",
+    "flexsearch": "^0.8.212",
+    "fuse.js": "^7.1.0",
+    "gray-matter": "^4.0.3",
+    "grey-matter": "^0.0.0",
+    "hast-util-to-string": "^3.0.1",
+    "next": "^16.0.7",
+    "next-cloudinary": "^6.17.4",
+    "next-mdx-remote": "^5.0.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "react-player": "^3.4.0",
+    "react-syntax-highlighter": "^16.1.0",
+    "rehype-autolink-headings": "^7.1.0",
+    "rehype-slug": "^6.0.0",
+    "remark-footnotes": "^4.0.1",
+    "remark-gfm": "^4.0.1",
+    "unist-util-visit": "^5.0.0"
+  },
+  "devDependencies": {
+    "@svgr/webpack": "^8.1.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.1",
+    "typescript": "^5.9.3"
+  }
+}
